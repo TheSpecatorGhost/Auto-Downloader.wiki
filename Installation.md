@@ -1,6 +1,5 @@
 <html>
 <body>
-<hr>
 <h2>Requirements</h2>
 <ul>
 <li>Minecraft <strong>1.20.1</strong></li>
