@@ -1,6 +1,5 @@
 <html>
 <body>
-<!--StartFragment--><html><head></head><body><h1>Installation</h1>
 <hr>
 <h2>Requirements</h2>
 <ul>
