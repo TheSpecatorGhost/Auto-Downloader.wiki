@@ -31,16 +31,6 @@ Configuration | Full config file reference, all fields, examples, and common mis
 Welcome to the official wiki for **Auto Downloader** — a Fabric mod that checks for missing files on every Minecraft launch and lets you download them instantly from an in-game prompt.
 
 ---
-
-## 📚 Pages
-
-| Page | Description |
-|---|---|
-| [[Installation](https://claude.ai/chat/Installation)](Installation) | How to install the mod and get started |
-| [[Configuration](https://claude.ai/chat/Configuration)](Configuration) | Full config file reference, all fields, examples, and common mistakes |
-
----
-
 ## Quick Overview
 
 Auto Downloader reads a JSON config file on every launch. If any configured files are missing from your game folder, a **Download Prompt** screen appears on the main menu — letting you download files individually or all at once, with an automatic restart when done.
