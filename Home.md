@@ -52,4 +52,4 @@ The mod is **client-side only** and requires no server-side installation.
 ## Links
 
 - 💬 [[Discord](https://discord.gg/PACNw3NMfE)](https://discord.gg/PACNw3NMfE)
-- 🐛 [[Issues](https://claude.ai/issues)](../../issues)
+- 🐛 [[Issues](https://github.com/TheSpecatorGhost/Auto-Downloader/issues)
