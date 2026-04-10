@@ -89,5 +89,3 @@ If the prompt does not appear, check that:
 - The files are not already present in their target folders
 
 ---
-
-← [[Back to Home](https://claude.ai/chat/Home)](Home)
