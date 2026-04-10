@@ -1,5 +1,6 @@
 <html>
 <body>
+<!--StartFragment--><html><head></head><body><h1>Auto Downloader Wiki</h1>
 <blockquote>
 <p><strong>Fabric 1.20.1 · Client-side only</strong></p>
 </blockquote>
@@ -21,7 +22,6 @@ Configuration | Full config file reference, all fields, examples, and common mis
 <h2>Links</h2>
 <ul>
 <li>💬 <a href="https://discord.gg/PACNw3NMfE">Discord</a></li>
-<li>🐛 <a href="https://claude.ai/issues">Issues</a></li>
 </ul></body></html><!--EndFragment-->
 </body>
 </html># Auto Downloader Wiki
@@ -52,4 +52,3 @@ The mod is **client-side only** and requires no server-side installation.
 ## Links
 
 - 💬 [[Discord](https://discord.gg/PACNw3NMfE)](https://discord.gg/PACNw3NMfE)
-- 🐛 [Issue](https://github.com/TheSpecatorGhost/Auto-Downloader/issues)
