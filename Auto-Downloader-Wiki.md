@@ -1,6 +1,5 @@
 <html>
 <body>
-<!--StartFragment--><html><head></head><body><h1>Auto Downloader Wiki</h1>
 <blockquote>
 <p><strong>Fabric 1.20.1 · Client-side only</strong></p>
 </blockquote>
