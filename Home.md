@@ -1,84 +1,56 @@
 <html>
 <body>
-<!--StartFragment--><html><head></head><body><h1>Installation</h1>
-<h2>Requirements</h2>
-<ul>
-<li>Minecraft <strong>1.20.1</strong></li>
-<li><a href="https://fabricmc.net/use/installer/">Fabric Loader</a></li>
-<li><a href="https://modrinth.com/mod/fabric-api">Fabric API</a></li>
-</ul>
-<hr>
-<h2>Steps</h2>
-<ol>
-<li>Install <strong>Fabric Loader</strong> for Minecraft 1.20.1 using the official installer.</li>
-<li>Download <strong>Fabric API</strong> and place it in your <code>mods/</code> folder.</li>
-<li>Download the latest <code>autodownload-x.x.x.jar</code> and place it in your <code>mods/</code> folder.</li>
-<li>Launch the game once — the config file is generated automatically.</li>
-<li>Close the game, then edit the config to add your files.</li>
-</ol>
+<!--StartFragment--><html><head></head><body><h1>Auto Downloader Wiki</h1>
 <blockquote>
-<p>See the <a href="https://claude.ai/chat/Configuration">Configuration</a> page for a full guide on setting up the config.</p>
+<p><strong>Fabric 1.20.1 · Client-side only</strong></p>
 </blockquote>
+<p>Welcome to the official wiki for <strong>Auto Downloader</strong> — a Fabric mod that checks for missing files on every Minecraft launch and lets you download them instantly from an in-game prompt.</p>
 <hr>
-<h2>Finding Your Minecraft Folder</h2>
+<h2>📚 Pages</h2>
 
-Platform | Path
+Page | Description
 -- | --
-Windows | %appdata%\.minecraft
-macOS | ~/Library/Application Support/minecraft
-Linux | ~/.minecraft
+Installation | How to install the mod and get started
+Configuration | Full config file reference, all fields, examples, and common mistakes
 
 
-<p>If you are using a custom launcher or profile, the game directory may be different. Check your launcher settings for the correct path.</p>
 <hr>
-<h2>Verifying It Works</h2>
-<p>After setting up your config, relaunch the game. If any files listed in your config are missing, the <strong>Download Prompt</strong> screen will appear automatically once the main menu loads.</p>
-<p>If the prompt does not appear, check that:</p>
+<h2>Quick Overview</h2>
+<p>Auto Downloader reads a JSON config file on every launch. If any configured files are missing from your game folder, a <strong>Download Prompt</strong> screen appears on the main menu — letting you download files individually or all at once, with an automatic restart when done.</p>
+<p>The mod is <strong>client-side only</strong> and requires no server-side installation.</p>
+<hr>
+<h2>Links</h2>
 <ul>
-<li>Your <code>downloads.json</code> config exists at <code>config/autodownload/downloads.json</code></li>
-<li>At least one entry has a valid <code>link</code> field</li>
-<li>The files are not already present in their target folders</li>
+<li>💬 <a href="https://discord.gg/PACNw3NMfE">Discord</a></li>
+<li>🐛 <a href="https://claude.ai/issues">Issues</a></li>
 </ul></body></html><!--EndFragment-->
 </body>
-</html># Installation
+</html># Auto Downloader Wiki
 
-## Requirements
+> **Fabric 1.20.1 · Client-side only**
 
-- Minecraft **1.20.1**
-- [[Fabric Loader](https://fabricmc.net/use/installer/)](https://fabricmc.net/use/installer/)
-- [[Fabric API](https://modrinth.com/mod/fabric-api)](https://modrinth.com/mod/fabric-api)
+Welcome to the official wiki for **Auto Downloader** — a Fabric mod that checks for missing files on every Minecraft launch and lets you download them instantly from an in-game prompt.
 
 ---
 
-## Steps
+## 📚 Pages
 
-1. Install **Fabric Loader** for Minecraft 1.20.1 using the official installer.
-2. Download **Fabric API** and place it in your `mods/` folder.
-3. Download the latest `autodownload-x.x.x.jar` and place it in your `mods/` folder.
-4. Launch the game once — the config file is generated automatically.
-5. Close the game, then edit the config to add your files.
-
-> See the [[Configuration](https://claude.ai/chat/Configuration)](Configuration) page for a full guide on setting up the config.
-
----
-
-## Finding Your Minecraft Folder
-
-| Platform | Path |
+| Page | Description |
 |---|---|
-| Windows | `%appdata%\.minecraft` |
-| macOS | `~/Library/Application Support/minecraft` |
-| Linux | `~/.minecraft` |
-
-If you are using a custom launcher or profile, the game directory may be different. Check your launcher settings for the correct path.
+| [[Installation](https://claude.ai/chat/Installation)](Installation) | How to install the mod and get started |
+| [[Configuration](https://claude.ai/chat/Configuration)](Configuration) | Full config file reference, all fields, examples, and common mistakes |
 
 ---
 
-## Verifying It Works
+## Quick Overview
 
-After setting up your config, relaunch the game. If any files listed in your config are missing, the **Download Prompt** screen will appear automatically once the main menu loads.
+Auto Downloader reads a JSON config file on every launch. If any configured files are missing from your game folder, a **Download Prompt** screen appears on the main menu — letting you download files individually or all at once, with an automatic restart when done.
 
-If the prompt does not appear, check that:
-- Your `downloads.json` config exists at `config/autodownload/downloads.json`
-- At least one entry has a valid `link` field
-- The files are not already present in their target folders
+The mod is **client-side only** and requires no server-side installation.
+
+---
+
+## Links
+
+- 💬 [[Discord](https://discord.gg/PACNw3NMfE)](https://discord.gg/PACNw3NMfE)
+- 🐛 [[Issues](https://claude.ai/issues)](../../issues)
