@@ -37,7 +37,7 @@ Welcome to the official wiki for **Auto Downloader** — a Fabric mod that check
 
 | Page | Description |
 |---|---|
-| [[Installation](https://claude.ai/chat/Installation)](Installation) | How to install the mod and get started |
+| [[Installation](https://github.com/TheSpecatorGhost/Auto-Downloader/wiki/Installation)](Installation) | How to install the mod and get started |
 | [[Configuration](https://claude.ai/chat/Configuration)](Configuration) | Full config file reference, all fields, examples, and common mistakes |
 
 ---
