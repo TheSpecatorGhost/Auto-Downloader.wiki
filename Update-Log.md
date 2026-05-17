@@ -1,3 +1,37 @@
+># Auto Downloader Release V1.1.1 Update Log
+
+This update mainly improves the Settings screen layout and usability, especially for smaller screens and longer menus.
+
+## 🖥 UI & UX Improvements
+- Improved overall Settings screen layout
+- Added proper scrolling support in the Settings menu
+- Added a visible scrollbar for easier navigation
+- Improved positioning of buttons and text fields
+- Better handling for smaller window sizes
+- Improved visibility behavior for UI elements
+- Settings menu now updates positions more reliably while scrolling
+
+## ⚙️ Settings Screen Improvements
+- Improved layout calculation system
+- Better spacing and organization between settings rows
+- Improved handling for VirusTotal settings section
+- Improved handling for warning toggle section
+- Better text field positioning and interaction
+
+## 🛠 Internal Changes
+- Refactored Settings screen rendering logic
+- Added improved scroll clamping and bounds handling
+- Improved internal widget visibility checks
+- Cleaner UI positioning system
+- General backend cleanup and optimization
+
+## 📦 Version Changes
+- Updated mod version metadata from `v1.1.0` → `v1.1.1`
+
+## 📌 Summary
+Version 1.1.1 is a smaller refinement update focused on improving the Settings screen experience, making navigation smoother and more reliable.
+
+---
 ># Auto Downloader Release V1.1.0 Update Log
 
 ## 🛡 Download Safety Improvements
