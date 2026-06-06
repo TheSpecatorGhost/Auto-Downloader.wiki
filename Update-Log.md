@@ -1,3 +1,19 @@
+># Auto Downloader Release V2.1.0 Update Log
+
+### 🐛 Bug Fix
+
+* Fixed an issue where pressing F11 (fullscreen toggle) during an active download could cause the download screen to enter an invalid state.
+* Added protection to prevent the same mod from being queued or downloaded multiple times while a previous download is still running.
+* Improved download state tracking to ensure downloads remain synchronized after UI refreshes or screen recreation.
+
+### 📦 Version Changes
+
+* Updated mod version metadata from `v2.0.0` → `v2.1.0`.
+
+### 📌 Summary
+
+Fixed a bug where pressing F11 during an active download could cause the download screen to glitch, allowing the same mod to be downloaded multiple times. Added improved download state tracking and duplicate-download prevention to ensure downloads remain properly synchronized even after UI refreshes or fullscreen changes.
+
 ---
 ># Auto Downloader Release V2.0.0 Update Log
 
