@@ -1,3 +1,39 @@
+---
+># Auto Downloader Release V2.0.0 Update Log
+
+### 🖥️ UI & UX Improvements
+
+* Added a new `OnlineConfigWarningScreen` to alert users before loading unverified remote configurations.
+* Updated the Settings screen with new event handlers and listeners to support remote synchronization options.
+* Improved warning prompt behaviors for safer user navigation.
+
+### 🌐 Online Configuration Features
+
+* Added `OnlineConfigLoader` to dynamically fetch and sync download lists from remote URLs.
+* Introduced `OnlineConfigMode` to manage different interaction levels with external configurations.
+* Implemented `OnlineListPermission` to give users complete control over what remote lists are allowed to do.
+* Added `OnlineConfigLoader$OnlineFileList` data structure to securely parse external file metadata.
+
+### ⚙️ Game Launch Improvements
+
+* Added `AutoDownloadClientMod$LaunchResolution` to handle state resolution and download sequencing during game startup.
+* Improved launch synchronization to ensure all configurations are finalized before execution.
+
+### 🛠️ Internal Changes
+
+* Refactored backend configuration architecture to natively support both local and remote data structures.
+* Integrated URL validation and permission checks into the download loader pipeline.
+* General backend cleanup and optimization for smoother external network requests.
+
+### 📦 Version Changes
+
+* Updated mod version metadata from `v1.1.1` → `v2.0.0`.
+
+### 📌 Summary
+
+Version 2.0.0 is a major architecture update that introduces an Online Configuration system, allowing remote configuration fetching, enhanced launch resolution handling, and strict security warning screens for untrusted sources.
+
+---
 ># Auto Downloader Release V1.1.1 Update Log
 
 This update mainly improves the Settings screen layout and usability, especially for smaller screens and longer menus.
