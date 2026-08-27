@@ -1,3 +1,127 @@
+> # Auto Downloader Release V2.2.0 Update Log
+
+### 🔐 Download Security Improvements
+
+* Added mandatory **SHA-256 checksum verification** for configured downloads.
+* Added a new `sha256` field to download entries.
+* Downloads now require a valid **64-character SHA-256 checksum** before they can start.
+* Downloaded files are verified against their configured checksum before being installed.
+* Files with an incorrect checksum are rejected instead of being placed into the target folder.
+* Downloads are now restricted to **HTTPS URLs**.
+* Added protection to prevent redirects from downgrading an HTTPS download to an insecure connection.
+* Added a **512 MiB maximum download size** to prevent unexpectedly large downloads.
+* Downloads are written to a temporary file and only moved into their final location after verification succeeds.
+
+### ⚠️ Configuration Changes
+
+* Added the new required `sha256` property to download entries.
+* Updated generated configuration documentation and examples to include SHA-256 checksums.
+* Manual update links now use the configured SHA-256 checksum to verify the downloaded file.
+* Removed the automatically generated example download entries from new default configurations.
+
+> **Important:** Configurations created with V2.1.0 or earlier may not contain a `sha256` field. A valid SHA-256 checksum must now be added to each downloadable entry.
+
+Example:
+
+```json
+{
+  "name": "My Mod",
+  "link": "https://example.com/file.jar",
+  "type": "mod",
+  "fileName": "",
+  "sha256": "put_the_64_character_sha256_checksum_here",
+  "manual-update": false,
+  "manual-link": ""
+}
+```
+
+### 🌐 Online Configuration Security
+
+* Online configuration URLs are now restricted to **HTTPS**.
+* Added validation to ensure online configuration redirects remain on HTTPS.
+* Added a **1 MiB size limit** for remote configuration files.
+* Added bounded network reads to prevent oversized remote responses from being loaded into memory.
+* Online download entries are now accepted only when they contain:
+
+  * A valid HTTPS download URL.
+  * A valid SHA-256 checksum.
+* Invalid or insecure entries from an online configuration are automatically ignored.
+* Manual update settings received from online configurations are cleared before the entry is used.
+* Improved failure handling so unsuccessful online configuration requests can safely fall back to the local configuration.
+
+### 🛡️ Online Configuration Permission Improvements
+
+* Reworked the online configuration warning flow.
+* When `onlineListPermission` is set to `warning`, the remote download list is no longer fetched before the user gives permission.
+* The local configuration is prepared first while waiting for the user's decision.
+* The online configuration is fetched only after the user accepts the warning.
+* Added protection against starting the same online configuration fetch multiple times.
+* If an approved online configuration fails to load, Auto Downloader automatically falls back to the local download list.
+
+### 🦠 VirusTotal Improvements
+
+* Significantly reworked the VirusTotal scanning system.
+* VirusTotal scans now return structured results containing:
+
+  * Malicious engine count.
+  * Suspicious engine count.
+  * Scan outcome.
+  * Whether the file should be quarantined.
+* Existing VirusTotal reports are now checked using the file's SHA-256 hash before uploading the file.
+* Files without an existing report can be uploaded and their analysis result automatically polled.
+* Added detection for both **malicious** and **suspicious** VirusTotal results.
+* Added request and response limits to improve reliability when communicating with VirusTotal.
+* VirusTotal responses are limited to **1 MiB**.
+* Added network request timeouts and additional HTTPS redirect validation.
+* Files larger than **32 MiB** are now skipped instead of being uploaded for scanning.
+
+### 🚨 Automatic Quarantine
+
+* Added automatic quarantine handling for files flagged by VirusTotal.
+* Files reported as malicious or suspicious are automatically moved out of their normal game folder.
+* Quarantined files are stored inside:
+
+```text
+autodownload-quarantine/
+```
+
+* Added automatic filename handling to prevent an existing quarantined file from being overwritten.
+* Added improved logging for quarantine success and failure states.
+
+### ⬇️ Download System Improvements
+
+* Added streaming SHA-256 calculation while files are downloading.
+* Added checksum validation before replacing existing files.
+* Added protection against oversized downloads even when the server does not provide a reliable `Content-Length`.
+* Added stricter URL validation for download requests.
+* Improved handling of HTTP errors and unsafe redirects.
+* Added connection and request timeouts to reduce the chance of downloads hanging indefinitely.
+* Improved cleanup behavior when a download fails before verification completes.
+
+### 🛠️ Internal Changes
+
+* Refactored launch-resolution handling for online and local configurations.
+* Separated online configuration loading from the initial local launch preparation.
+* Added new `ScanResult`, `ScanVerdict`, and `TextResponse` structures to the VirusTotal scanner.
+* Reworked VirusTotal scanning from a fire-and-forget process into an asynchronous result-based system.
+* Improved remote response size handling to reduce memory and network risks.
+* Added additional validation throughout the configuration and download pipeline.
+* Improved fallback behavior when remote configuration loading fails.
+* General security, networking, and backend reliability improvements.
+
+### 📦 Version Changes
+
+* Updated mod version metadata from `v2.1.0` → `v2.2.0`.
+
+### 📌 Summary
+
+Version 2.2.0 is primarily a **security-focused update** that adds mandatory SHA-256 verification, HTTPS-only downloads, hardened online configuration loading, and a significantly improved VirusTotal scanning system.
+
+Downloads are now verified before installation, remote configurations are not fetched before user approval when permission warnings are enabled, and files detected as malicious or suspicious by VirusTotal can automatically be moved into quarantine.
+
+**Existing V2.1.0 configurations must be updated with valid SHA-256 checksums for downloadable files.**
+
+---
 ># Auto Downloader Release V2.1.0 Update Log
 
 ### 🐛 Bug Fix
