@@ -1,3 +1,158 @@
+# Auto Downloader V2.3.0 Update Log
+
+V2.3.0 brings several new features focused on making Auto Downloader easier to use, safer, and more convenient for managing your Minecraft files.
+
+---
+
+## 🔄 Modrinth Update Checker
+
+Auto Downloader can now check supported Modrinth downloads for newer versions.
+
+When an update is available, you will see a new **Modrinth Updates** screen where you can choose what you want to do.
+
+You can:
+
+* **Update** the file to the newer version.
+* **Ignore** the available update.
+* Pause and resume an update while it is downloading.
+
+After a successful update, Auto Downloader will automatically update the saved download information for you.
+
+Currently, the update checker is designed for:
+
+* Minecraft **1.20.1**
+* **Fabric**
+* Release and Beta versions
+
+---
+
+## 📥 New Compatibility Inbox
+
+V2.3.0 adds a new **Inbox** to help warn you about mods that may not support your Minecraft version.
+
+After downloading a mod, Auto Downloader can check the compatibility information provided by the mod.
+
+If a mod may not support Minecraft **1.20.1**, it can appear inside your Inbox.
+
+From the Inbox, you can choose:
+
+* **Delete** — Remove the mod.
+* **Disable** — Keep the mod but stop Minecraft from loading it.
+* **Ignore** — Keep the mod and dismiss the warning.
+
+This makes it easier to find potentially incompatible mods before they cause problems when starting Minecraft.
+
+---
+
+## 📸 Configuration Snapshots
+
+You can now create **Snapshots** of your Auto Downloader file list.
+
+Snapshots are useful if you want to save your current setup before making changes.
+
+You can:
+
+* Create a snapshot.
+* View your saved snapshots.
+* Restore an older snapshot.
+* Delete snapshots you no longer need.
+
+> Snapshots save your **Auto Downloader configuration/file list**. They are not a backup of your entire Minecraft folder.
+
+---
+
+## ⏯️ Pause & Resume Downloads
+
+Downloads are now easier to control.
+
+You can now:
+
+* **Pause** an active download.
+* **Resume** a paused download.
+* **Remove** a download you no longer want.
+
+This is especially useful for larger files or slower internet connections.
+
+---
+
+## 📁 Custom Download Folders
+
+V2.3.0 adds support for **Custom** download locations.
+
+This allows supported configurations to place files into a specific folder inside your Minecraft directory instead of only using the normal Mods, Resource Packs, Shader Packs, or Data Packs locations.
+
+For safety, custom downloads are still restricted to folders inside your Minecraft directory.
+
+---
+
+## 🔐 SHA-512 Support
+
+Auto Downloader now supports **SHA-512** checksums in addition to SHA-256.
+
+Checksums are used to verify that the file you downloaded is exactly the file that was expected.
+
+You do not need to change your existing configuration just because of this update.
+
+Existing SHA-256 downloads will continue to work.
+
+---
+
+## 🦠 Improved VirusTotal Protection
+
+VirusTotal scanning has been improved in V2.3.0.
+
+When VirusTotal protection is enabled, Auto Downloader continues to check files before allowing them to be installed.
+
+The new version also handles cancelled or interrupted downloads more reliably.
+
+---
+
+## ⏱️ Better Protection Against Stuck Downloads
+
+Downloads that stop responding for too long can now be stopped automatically instead of remaining stuck forever.
+
+This should make Auto Downloader more reliable when:
+
+* A download server stops responding.
+* Your connection is interrupted.
+* A download becomes stuck.
+
+---
+
+## 🔒 Improved Safety
+
+V2.3.0 includes several additional safety improvements.
+
+Auto Downloader now has stronger protection against downloads trying to save files in places they should not be able to access.
+
+Custom downloads, snapshots, Inbox actions, and normal downloads are all checked more carefully before files are changed.
+
+---
+
+## ✨ V2.3.0 Highlights
+
+The biggest changes in this update are:
+
+* 🔄 **Modrinth Update Checker**
+* 📥 **Compatibility Inbox**
+* 📸 **Configuration Snapshots**
+* ⏯️ **Pause / Resume / Remove Downloads**
+* 📁 **Custom Download Folders**
+* 🔐 **SHA-512 Support**
+* 🦠 **Improved VirusTotal Protection**
+* ⏱️ **Better protection against stuck downloads**
+* 🔒 **Additional download safety improvements**
+
+---
+
+## 📦 Version
+
+**V2.2.0 → V2.3.0**
+
+V2.3.0 focuses on giving players more control over their downloads while making it easier to keep mods updated, detect potentially incompatible files, save configurations, and recover from download problems.
+
+
+---
 > # Auto Downloader Release V2.2.0 Update Log
 
 ### 🔐 Download Security Improvements
